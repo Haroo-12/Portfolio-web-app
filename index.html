@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Muhammad Haroon — Frontend Engineer building scalable, high-performance web experiences with React.js, TypeScript, Tailwind CSS, Supabase, and Firebase."
+    />
+    <title>Muhammad Haroon — Frontend Engineer</title>
+    <link rel="preload" as="image" type="image/webp" href="/src/HomrComponents/hero-portrait.webp" fetchpriority="high" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-obsidian text-ivory antialiased selection:bg-white/25 selection:text-white">
+    <div id="app-loader" class="app-loader" role="status" aria-live="polite">
+      <div class="app-loader__inner">
+        <span class="app-loader__mark" aria-hidden="true">MH</span>
+        <span class="app-loader__bar" aria-hidden="true"></span>
+        <span class="sr-only">Loading portfolio…</span>
+        <p class="app-loader__status" hidden></p>
+        <button type="button" class="app-loader__retry" hidden onclick="location.reload()">Reload</button>
+      </div>
+    </div>
+    <script>
+      (function () {
+        var loader = document.getElementById('app-loader');
+        function showStatus(message) {
+          if (!loader || loader.dataset.state === 'done') return;
+          loader.querySelector('.app-loader__status').textContent = message;
+          loader.querySelector('.app-loader__status').hidden = false;
+          loader.querySelector('.app-loader__retry').hidden = false;
+        }
+        window.addEventListener('error', function (event) {
+          var el = event.target;
+          var url = el && (el.src || el.href);
+          if (url && url.indexOf(location.origin) === 0 && (el.tagName === 'SCRIPT' || el.tagName === 'LINK')) {
+            showStatus('Something went wrong while loading the site. Please try again.');
+          }
+        }, true);
+        window.__appLoaderTimer = setTimeout(function () {
+          showStatus('This is taking longer than usual. Check your connection or reload.');
+        }, 12000);
+      })();
+    </script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
