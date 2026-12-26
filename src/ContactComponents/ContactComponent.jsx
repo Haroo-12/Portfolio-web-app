@@ -5,9 +5,8 @@ import {
   AlertCircle,
   ArrowUpRight,
   Briefcase,
-  Info,
-  Loader2,
   MapPin,
+  MessageCircle,
   Send,
 } from 'lucide-react';
 import { GitHubIcon, LinkedInIcon } from '../Components/SocialIcons';
@@ -23,12 +22,17 @@ gsap.registerPlugin(ScrollTrigger);
 const DETAIL_ICONS = {
   MapPin,
   Briefcase,
+  MessageCircle,
 };
 
 const SOCIAL_ICONS = {
   Linkedin: LinkedInIcon,
   Github: GitHubIcon,
+  Whatsapp: MessageCircle,
 };
+
+// Haroon's WhatsApp number in international format (Pakistan: 0314 9234050).
+const WHATSAPP_NUMBER = '923149234050';
 
 const INITIAL_FORM_STATE = {
   fullName: '',
@@ -43,7 +47,6 @@ const ContactComponent = () => {
   const sectionRef = useRef(null);
   const [formValues, setFormValues] = useState(INITIAL_FORM_STATE);
   const [fieldErrors, setFieldErrors] = useState({});
-  const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitStatus, setSubmitStatus] = useState(null);
 
   useEffect(() => {
@@ -98,7 +101,7 @@ const ContactComponent = () => {
     return errors;
   };
 
-  const handleSubmit = async (event) => {
+  const handleSubmit = (event) => {
     event.preventDefault();
     const errors = validateForm();
 
@@ -111,20 +114,26 @@ const ContactComponent = () => {
       return;
     }
 
-    setIsSubmitting(true);
-    setSubmitStatus(null);
-
-    try {
-      // Integration hook: connect EmailJS, Formspree, or a Supabase Edge Function here.
-      await new Promise((resolve) => setTimeout(resolve, 600));
-      setSubmitStatus({
-        type: 'integration-required',
-        message:
-          'Form input is valid, but email delivery is not connected to a backend service yet. Please connect an email/API integration or reach out directly via LinkedIn.',
-      });
-    } finally {
-      setIsSubmitting(false);
+    // Send the inquiry straight to Haroon on WhatsApp, pre-filled and ready to send.
+    const text = [
+      `Hello Haroon, I'm ${formValues.fullName.trim()}.`,
+      '',
+      `Subject: ${formValues.subject.trim()}`,
+      '',
+      formValues.message.trim(),
+      '',
+      `My email: ${formValues.email.trim()}`,
+    ].join('\n');
+    const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+    const opened = window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+    if (!opened) {
+      window.location.href = whatsappUrl;
+      return;
     }
+    setSubmitStatus({
+      type: 'success',
+      message: 'WhatsApp is opening with your message ready — just press send there and it comes straight to me.',
+    });
   };
 
   return (
@@ -224,10 +233,11 @@ const ContactComponent = () => {
           >
             <div className="border-b border-white/10 pb-4">
               <h3 className="font-sans text-2xl font-bold tracking-tight text-white">
-                Send a Message
+                Message Me on WhatsApp
               </h3>
               <p className="mt-1 text-xs sm:text-sm text-gray-400">
-                All fields are required. Architecture is ready for backend/email integration.
+                Fill this in and it opens WhatsApp with your message ready to send — it comes
+                straight to me at +92 314 9234050.
               </p>
             </div>
 
@@ -319,7 +329,7 @@ const ContactComponent = () => {
                 {submitStatus.type === 'error' ? (
                   <AlertCircle className="mt-0.5 h-4 w-4 shrink-0 text-white" aria-hidden="true" />
                 ) : (
-                  <Info className="mt-0.5 h-4 w-4 shrink-0 text-gray-300" aria-hidden="true" />
+                  <MessageCircle className="mt-0.5 h-4 w-4 shrink-0 text-gray-300" aria-hidden="true" />
                 )}
                 <span>{submitStatus.message}</span>
               </div>
@@ -327,20 +337,10 @@ const ContactComponent = () => {
 
             <button
               type="submit"
-              disabled={isSubmitting}
-              className="inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-gray-300 to-gray-400 px-7 py-3.5 text-sm font-semibold text-obsidian transition-all duration-300 hover:from-ivory hover:to-gray-300 disabled:opacity-60 disabled:cursor-not-allowed"
+              className="inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-gray-300 to-gray-400 px-7 py-3.5 text-sm font-semibold text-obsidian transition-all duration-300 hover:from-ivory hover:to-gray-300"
             >
-              {isSubmitting ? (
-                <>
-                  <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />
-                  <span>Validating...</span>
-                </>
-              ) : (
-                <>
-                  <span>Send Message</span>
-                  <Send className="h-4 w-4" aria-hidden="true" />
-                </>
-              )}
+              <span>Send via WhatsApp</span>
+              <Send className="h-4 w-4" aria-hidden="true" />
             </button>
           </form>
         </div>

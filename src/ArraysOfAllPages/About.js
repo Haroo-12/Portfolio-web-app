@@ -7,8 +7,8 @@ export const aboutHeaderData = [
     headingLead: 'Focused on Clean Code &',
     headingAccent: 'Modern Interfaces.',
     name: 'Muhammad Haroon',
-    role: 'Frontend Developer',
-    identity: 'Muhammad Haroon — Frontend Developer',
+    role: 'Frontend Engineer',
+    identity: 'Muhammad Haroon — Frontend Engineer',
     location: 'Hyderabad, Sindh, Pakistan',
     availability: 'Available for Opportunities',
     ctaLabel: "Let's Connect",
@@ -23,7 +23,7 @@ export const aboutHeaderData = [
 export const aboutParagraphs = [
   {
     id: 'about-p1',
-    text: "I'm Muhammad Haroon, a Frontend Developer based in Hyderabad, Sindh, Pakistan with 1.5+ years of hands-on experience building responsive websites, e-commerce storefronts, and modern web applications.",
+    text: "I'm Muhammad Haroon, a Frontend Engineer based in Hyderabad, Sindh, Pakistan with 1.5+ years of hands-on experience building responsive websites, e-commerce storefronts, and modern web applications.",
   },
   {
     id: 'about-p2',

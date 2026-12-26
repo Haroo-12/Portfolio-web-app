@@ -6,14 +6,14 @@ export const homeHeroData = [
     name: 'Muhammad Haroon',
     firstName: 'Muhammad',
     lastName: 'Haroon',
-    role: 'Full Stack Developer',
+    role: 'Frontend Engineer',
     location: 'Hyderabad, Sindh, Pakistan',
     description:
       'I help businesses get online, save time and win more customers with fast, reliable websites and web apps.',
     portrait: heroPortrait,
     portraitWidth: 900,
     portraitHeight: 600,
-    portraitAlt: 'Monochrome studio portrait of Muhammad Haroon, Full Stack Developer',
+    portraitAlt: 'Monochrome studio portrait of Muhammad Haroon, Frontend Engineer',
     primaryCta: {
       label: 'Explore My Work',
       targetId: 'projects',

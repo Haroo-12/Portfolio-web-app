@@ -1,0 +1,72 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 3226 >>
+stream
+BT /F2 20 Tf 48 800 Td (MUHAMMAD HAROON) Tj ET
+BT /F1 12 Tf 48 774 Td (Frontend Engineer - React & TypeScript) Tj ET
+BT /F1 10 Tf 48 756 Td (Hyderabad, Sindh, Pakistan  |  WhatsApp: +92 314 9234050) Tj ET
+BT /F1 10 Tf 48 742 Td (github.com/Haroo-12  |  haroon-portfolio-web.vercel.app) Tj ET
+BT /F1 10 Tf 48 728 Td (linkedin.com/in/muhammad-haroon-b7014a399) Tj ET
+BT /F2 12 Tf 48 706 Td (SUMMARY) Tj ET
+BT /F1 10 Tf 48 690 Td (Frontend engineer with 1.5+ years of hands-on experience building responsive) Tj ET
+BT /F1 10 Tf 48 677 Td (business websites, e-commerce storefronts, dashboards and modern web) Tj ET
+BT /F1 10 Tf 48 664 Td (applications. I specialize in React.js, JavaScript, TypeScript and Tailwind CSS,) Tj ET
+BT /F1 10 Tf 48 651 Td (with Supabase and Firebase for authentication, database workflows, role-based) Tj ET
+BT /F1 10 Tf 48 638 Td (access \(RBAC/RLS\) and secure production deployments.) Tj ET
+BT /F2 12 Tf 48 616 Td (FEATURED PROJECTS) Tj ET
+BT /F2 10 Tf 48 600 Td (AutoCore Dealership CRM - Lead management panel for car showrooms.) Tj ET
+BT /F1 10 Tf 48 587 Td (React.js, Tailwind CSS, Supabase, React Router DOM, Vercel.) Tj ET
+BT /F1 10 Tf 48 574 Td (Replaced manual Excel lead tracking with a single sales workflow: leads from) Tj ET
+BT /F1 10 Tf 48 561 Td (Facebook Ads, WhatsApp, website and manual entry, one-click status updates) Tj ET
+BT /F1 10 Tf 48 548 Td (and date-range reporting for the owner.) Tj ET
+BT /F2 10 Tf 48 530 Td (Restaurant Management System - Online ordering, POS & owner dashboard.) Tj ET
+BT /F1 10 Tf 48 517 Td (React.js, Tailwind CSS, Supabase, Role-Based Access, RLS, Vercel.) Tj ET
+BT /F2 10 Tf 48 499 Td (Dental Clinic Website - Turning social presence into patient trust.) Tj ET
+BT /F1 10 Tf 48 486 Td (React.js, Tailwind CSS, responsive web design, Vercel. Mobile-first site with) Tj ET
+BT /F1 10 Tf 48 473 Td (services, results, reviews, pricing and appointment details in one place.) Tj ET
+BT /F2 10 Tf 48 455 Td (RK Fragrance - Full-stack e-commerce website with admin panel.) Tj ET
+BT /F1 10 Tf 48 442 Td (React.js, Supabase, Cloudinary, Tailwind CSS, Vercel \(custom domain\).) Tj ET
+BT /F1 10 Tf 48 429 Td (Storefront plus admin panel for product and order management, built to fix) Tj ET
+BT /F1 10 Tf 48 416 Td (order mix-ups and lost sales from social media chats.) Tj ET
+BT /F2 12 Tf 48 394 Td (SKILLS) Tj ET
+BT /F1 10 Tf 48 378 Td (Frontend: HTML5, CSS3, JavaScript \(ES6+\), TypeScript, React.js, Tailwind CSS,) Tj ET
+BT /F1 10 Tf 48 365 Td (Bootstrap, Responsive Web Design) Tj ET
+BT /F1 10 Tf 48 352 Td (Backend & Database: Supabase, Firebase, Authentication, Role-Based Access) Tj ET
+BT /F1 10 Tf 48 339 Td (Control, Row Level Security \(RLS\), SQL, Node.js, MongoDB, REST APIs) Tj ET
+BT /F1 10 Tf 48 326 Td (Tools & Deployment: Git & GitHub, Vercel, Netlify, Hosting & Domain Setup,) Tj ET
+BT /F1 10 Tf 48 313 Td (SEO Basics, Performance Optimization) Tj ET
+BT /F2 12 Tf 48 291 Td (SERVICES) Tj ET
+BT /F1 10 Tf 48 275 Td (Frontend development, business websites, e-commerce development, admin) Tj ET
+BT /F1 10 Tf 48 262 Td (panels & dashboards, backend & database integration, deployment & website) Tj ET
+BT /F1 10 Tf 48 249 Td (optimization.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000003529 00000 n 
+0000003599 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3674
+%%EOF

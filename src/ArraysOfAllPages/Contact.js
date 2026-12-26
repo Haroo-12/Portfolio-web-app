@@ -5,7 +5,7 @@ export const contactHeaderData = [
     headingLead: "Let's Build Something",
     headingItalic: 'Together.',
     description:
-      'Have a web application, business website, or e-commerce platform in mind? Feel free to reach out via LinkedIn, GitHub, or the inquiry form.',
+      'Have a web application, business website, or e-commerce platform in mind? Message me directly on WhatsApp, or reach out via LinkedIn or GitHub.',
     location: 'Hyderabad, Sindh, Pakistan',
     identity: 'Muhammad Haroon — Frontend Engineer',
   },
@@ -19,6 +19,12 @@ export const contactDetailsList = [
     iconName: 'MapPin',
   },
   {
+    id: 'detail-whatsapp',
+    label: 'WhatsApp',
+    value: '+92 314 9234050',
+    iconName: 'MessageCircle',
+  },
+  {
     id: 'detail-role',
     label: 'Role',
     value: 'Frontend Engineer (1.5+ Years Experience)',
@@ -27,6 +33,13 @@ export const contactDetailsList = [
 ];
 
 export const contactSocialLinks = [
+  {
+    id: 'social-whatsapp',
+    name: 'WhatsApp',
+    handle: '+92 314 9234050',
+    url: 'https://wa.me/923149234050?text=Hello%20Haroon%2C%20I%20found%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project.',
+    iconName: 'Whatsapp',
+  },
   {
     id: 'social-linkedin',
     name: 'LinkedIn',
